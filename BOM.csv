@@ -1,0 +1,31 @@
+Qty,References,Value,Footprint,Side
+2,C9 C10,100nF,C_0603_1608Metric,Top
+1,C3,100nF,C_0603_1608Metric,Bottom
+3,C2 C6 C8,10uF,C_0805_2012Metric,Top
+1,C7,10uF,C_0805_2012Metric,Bottom
+2,C4 C5,1uF,C_0603_1608Metric,Top
+1,C1,4.7uF 25V,C_0805_2012Metric,Top
+1,D3,CHG,LED_0603_1608Metric,Top
+2,D1 D2,PMEG2010AEJ,D_SOD-323F,Top
+1,J5,Left header,PinHeader_1x12_P2.54mm_Vertical,Top
+1,J3,LiPo 1S,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,Top
+1,J4,Qwiic,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,Top
+1,J6,Right header,PinHeader_1x12_P2.54mm_Vertical,Top
+1,J2,SOLAR 5-6V,"TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal",Top
+1,J1,USB-C,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,Top
+1,Q1,AO3401A,SOT-23,Top
+1,R6,1.5k,R_0603_1608Metric,Top
+1,R5,1.8k,R_0603_1608Metric,Top
+2,R12 R15,100k,R_0603_1608Metric,Top
+3,R3 R4 R16,10k,R_0603_1608Metric,Top
+3,R8 R9 R10,1M,R_0603_1608Metric,Top
+1,R7,1k,R_0603_1608Metric,Top
+1,R11,330k,R_0603_1608Metric,Top
+2,R13 R14,4.7k,R_0603_1608Metric,Top
+2,R1 R2,5.1k,R_0603_1608Metric,Top
+1,SW2,BOOT,SW_SPST_TL3342,Top
+1,SW1,RESET,SW_SPST_TL3342,Top
+1,U2,BQ24074RGT,VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias,Top
+1,U1,ESP32-S3-WROOM-1,ESP32-S3-WROOM-1,Top
+1,U4,USBLC6-2SC6,SOT-23-6,Top
+1,U3,XC6220B331MR,SOT-23-5,Top

@@ -1,0 +1,72 @@
+** Drc report for esp32s3_solar_board.kicad_pcb **
+** Created on 2026-12-22 08:55:56 **
+
+** Found 18 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(22.9700 mm, 55.8000 mm): Reference 'R9'
+    @(22.9100 mm, 55.9406 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(9.1700 mm, 45.6000 mm): Reference 'D3'
+    @(9.1225 mm, 45.8373 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(6.9225 mm, 44.8373 mm): Line on F.Silkscreen
+    @(7.1700 mm, 45.6000 mm): Reference 'R7'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(4.9225 mm, 44.8373 mm): Line on F.Silkscreen
+    @(4.9700 mm, 44.6000 mm): Reference 'R11'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(7.7500 mm, 37.0500 mm): Line on F.Silkscreen
+    @(11.0000 mm, 37.1700 mm): Reference 'C4'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(11.0000 mm, 37.1700 mm): Reference 'C4'
+    @(10.7000 mm, 36.6000 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(28.5225 mm, 50.4373 mm): Line on F.Silkscreen
+    @(28.7200 mm, 51.0000 mm): Reference 'J4'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(14.6000 mm, 52.5700 mm): Reference 'R5'
+    @(-1.6100 mm, -1.6100 mm): Polygon on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(22.9700 mm, 55.8000 mm): Reference 'R9'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(28.7200 mm, 51.0000 mm): Reference 'J4'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(4.9700 mm, 44.6000 mm): Reference 'R11'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(9.1700 mm, 45.6000 mm): Reference 'D3'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(19.9200 mm, 30.8000 mm): Reference 'C6'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(7.1700 mm, 45.6000 mm): Reference 'R7'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(11.0000 mm, 37.1700 mm): Reference 'C4'
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'.
+    Local override; Severity: warning
+    @(18.0000 mm, 12.7500 mm): Footprint U1
+[lib_footprint_mismatch]: Footprint 'JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal' does not match copy in library 'Connector_JST'.
+    Local override; Severity: warning
+    @(32.7000 mm, 51.0000 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'TerminalBlock_Phoenix_PT-1,5-2-3.5-H_1x02_P3.50mm_Horizontal' does not match copy in library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(2.4000 mm, 65.4000 mm): Footprint J2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
